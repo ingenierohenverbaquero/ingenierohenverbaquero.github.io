@@ -14,5 +14,3 @@ La portada es una escena 3D: el portátil, el servidor y el teléfono representa
 | `fuentes/` | Red Hat Display y Red Hat Text, con licencia SIL Open Font License |
 
 Los iconos de tecnologías son de [Simple Icons](https://simpleicons.org/).
-
-Para verla en el computador hay que abrirla desde un servidor local, como XAMPP. Con doble clic en el archivo no carga la escena.
